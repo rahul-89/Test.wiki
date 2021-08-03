@@ -1,8 +1,8 @@
 Join Zoom Meeting
-https://us04web.zoom.us/j/77450647273?pwd=QzZ6LzRlMGwyamF6RFF6Y2VsYUVsQT09
+https://us04web.zoom.us/j/74487663944?pwd=NU5aWiszTkxMMDY5eXRwd1k1SVBldz09
 
-Meeting ID: 774 5064 7273
-Passcode: PwXeC4
+Meeting ID: 744 8766 3944
+Passcode: tMy3eg
 
 
 
