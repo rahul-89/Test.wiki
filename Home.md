@@ -1,8 +1,8 @@
 Join Zoom Meeting
-https://us04web.zoom.us/j/72386425532?pwd=dm5aUlBrZ1ZwY2RtWmxUU2xVdm1rdz09
+https://us04web.zoom.us/j/73246164677?pwd=Rks3WkhmY1FFbVUxMDhXYTVXaTFyQT09
 
-Meeting ID: 723 8642 5532
-Passcode: 1BX4XV
+Meeting ID: 732 4616 4677
+Passcode: CbFt1u
 
 
 
