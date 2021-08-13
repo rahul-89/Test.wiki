@@ -1,8 +1,8 @@
 Join Zoom Meeting
-https://us04web.zoom.us/j/77246289391?pwd=Q3ozR21Dbkg0MnBsM2Z1eWtEMjR5Zz09
+https://us04web.zoom.us/j/73104045133?pwd=cUpDcEl1a3BHWG4zbFFhYmVYY1FIZz09
 
-Meeting ID: 772 4628 9391
-Passcode: r1nPmE
+Meeting ID: 731 0404 5133
+Passcode: ef1Tdw
 
 
 
